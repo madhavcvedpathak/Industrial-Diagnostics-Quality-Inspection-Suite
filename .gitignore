@@ -1,0 +1,37 @@
+# ====================================================================
+# Environments & Cache
+# ====================================================================
+.venv/
+src/__pycache__/
+__pycache__/
+*.pyc
+
+# ====================================================================
+# Datasets & Large Image Folders
+# ====================================================================
+# Excludes the raw casting image data folders
+casting_512x512/
+casting_data/
+
+# Excludes the csv data folder containing predictive_maintenance.csv
+data/
+
+# ====================================================================
+# Trained Model Weights & Database Files (Root Level)
+# ====================================================================
+# Excludes your SQLite database 
+machinery_diagnostics.db
+
+# Excludes Scikit-Learn saved models and scalers
+failure_model.pkl
+failure_scaler.pkl
+
+# Excludes PyTorch weights
+quality_classifier_pt.pth
+
+# ====================================================================
+# IDEs and OS junk
+# ====================================================================
+.vscode/
+.idea/
+.DS_Store

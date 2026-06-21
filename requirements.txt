@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+torch
+torchvision
+# Note: tensorflow is omitted from requirements due to Python 3.14 incompatibility on Windows.
+# The project contains a robust PyTorch fallback for the image classifier.
+streamlit
+pillow
+matplotlib
